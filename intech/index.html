@@ -11,9 +11,16 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0}dt{c
 @media (max-width:520px){dl{grid-template-columns:1fr}dt{margin-top:8px}}
 a{color:var(--primary)}li{margin:4px 0}
 .tag{display:inline-block;background:var(--soft);color:var(--primary);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+.apps{display:grid;gap:16px;margin-top:12px}
+.app{border:1px solid var(--border);border-radius:14px;padding:16px 18px;background:var(--bg)}
+.app h3{margin:0 0 4px;font-size:18px}.app p{margin:6px 0;color:var(--text)}
+.app .links{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px}
+.app .links li{margin:0}
+.tag.soon{background:transparent;border:1px solid var(--border);color:var(--text2)}
+.lead{color:var(--text2);margin:0 0 4px}
 footer{color:var(--text2);font-size:13px;text-align:center}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Intech Solutions","email":"falecom.intech@gmail.com","taxID":"42.301.712/0001-90","address":{"@type":"PostalAddress","streetAddress":"Rua Joaquim Monteiro Raphael, 274","addressLocality":"Campinas","addressRegion":"SP","postalCode":"13101-014","addressCountry":"BR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Intech Solutions","url":"https://patricksud.github.io/intech/","email":"falecom.intech@gmail.com","taxID":"42.301.712/0001-90","address":{"@type":"PostalAddress","streetAddress":"Rua Joaquim Monteiro Raphael, 274","addressLocality":"Campinas","addressRegion":"SP","postalCode":"13101-014","addressCountry":"BR"}}</script>
 </head><body><div class="wrap">
 <header><h1>Intech Solutions</h1><p>Aplicativos e soluções digitais, desenvolvidos em Campinas (SP).</p></header>
 
@@ -25,14 +32,29 @@ footer{color:var(--text2);font-size:13px;text-align:center}
 </dl></section>
 
 <section><h2>Aplicativos</h2>
-<p><strong>Assinaturas em Dia</strong> <span class="tag">Android</span><br>Veja quanto suas assinaturas custam por mês e receba um aviso antes de cada cobrança. Sem conta e sem conexão com o banco: os dados ficam só no seu aparelho. Disponível em breve na Google Play.</p>
-<ul><li><a href="../assinaturas-em-dia/privacidade.html">Política de Privacidade</a> (PT · EN · ES)</li><li><a href="../assinaturas-em-dia/termos.html">Termos de Uso</a> (PT · EN · ES)</li></ul></section>
+<p class="lead">Todos os aplicativos da Intech Solutions na Google Play. Cada um tem política de privacidade e termos de uso próprios, em português, inglês e espanhol.</p>
+<div class="apps">
 
-<section><h2>Identidade visual</h2><p>Logotipo, cores e demais arquivos da marca Intech Solutions: <a href="identidade-visual/">kit de identidade visual</a>.</p></section>
+<!-- ===== APPS:INICIO — para adicionar um app, copie um bloco <article class="app"> inteiro e ajuste. Quando o app entrar na Play, troque o <span class="tag soon"> pelo link "Google Play". ===== -->
+
+<article class="app" id="assinaturas-em-dia">
+<h3>Assinaturas em Dia</h3>
+<p><span class="tag">Android</span> <span class="tag soon">Em breve na Google Play</span></p>
+<p>Veja quanto suas assinaturas custam por mês e receba um aviso antes de cada cobrança. Sem conta e sem conexão com o banco: os dados ficam só no seu aparelho. Também em inglês (Subscriptions on Track) e espanhol (Suscripciones al Día).</p>
+<ul class="links">
+<!-- Depois da publicação, acrescente: <li><a href="https://play.google.com/store/apps/details?id=com.fabricadeapps.assinaturasemdia">Google Play</a></li> -->
+<li><a href="../assinaturas-em-dia/privacidade.html">Política de Privacidade</a></li>
+<li><a href="../assinaturas-em-dia/termos.html">Termos de Uso</a></li>
+</ul>
+</article>
+
+<!-- ===== APPS:FIM ===== -->
+
+</div></section>
 
 <section><h2>Suporte e privacidade</h2><p>Dúvidas, suporte e pedidos sobre dados pessoais: escreva para <a href="mailto:falecom.intech@gmail.com">falecom.intech@gmail.com</a>. Respondemos em até 15 dias.</p></section>
 
-<section lang="en"><h2>About (English)</h2><p>Intech Solutions is a Brazilian company based in Campinas, São Paulo, that builds mobile apps and digital solutions. Company registration (CNPJ): 42.301.712/0001-90. Address: Rua Joaquim Monteiro Raphael, 274, Jardim New York, Campinas, SP, 13101-014, Brazil. Contact: <a href="mailto:falecom.intech@gmail.com">falecom.intech@gmail.com</a>. Our first app, Subscriptions on Track (Assinaturas em Dia), is coming soon to Google Play; its <a href="../assinaturas-em-dia/privacidade.html">privacy policy</a> is available in English, Portuguese and Spanish.</p></section>
+<section lang="en"><h2>About (English)</h2><p>Intech Solutions is a Brazilian company based in Campinas, São Paulo, that builds mobile apps and digital solutions. Company registration (CNPJ): 42.301.712/0001-90. Address: Rua Joaquim Monteiro Raphael, 274, Jardim New York, Campinas, SP, 13101-014, Brazil. Contact: <a href="mailto:falecom.intech@gmail.com">falecom.intech@gmail.com</a>. Our apps are listed above; each one has its own privacy policy and terms of use in English, Portuguese and Spanish.</p></section>
 
 <footer>© 2026 Intech Solutions · CNPJ 42.301.712/0001-90</footer>
 </div></body></html>
